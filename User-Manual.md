@@ -76,6 +76,7 @@ To defeat all the enemies, you will have to apply all the fighting skills. The g
 
 
 However, in this game there are archers who hide in their barrels, they cannot be killed, as they always hide from the player in their barrels.
+
 ![image](https://github.com/user-attachments/assets/ce02748c-6f78-44ce-81ea-73564477e6f4) ![image](https://github.com/user-attachments/assets/270ca540-8cca-42ee-a871-17dd960706d7)
 
 ### 5. Completing a Level:
@@ -95,4 +96,5 @@ Show your platforming skills and timing to overcome these challenges and complet
 After completing the game or accessing the main menu, you may find a `CREDITS` option.
 Select the `CREDITS` option to view the credits for the game.
 The credits usually include information about the game developer, designer/artist, musicians involved in creating the game.
+
 ![image](https://github.com/user-attachments/assets/a6061d96-c570-4e4e-9db8-cbe97e5b465f)
