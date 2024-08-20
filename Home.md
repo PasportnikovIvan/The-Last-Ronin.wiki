@@ -1,5 +1,5 @@
 # Welcome to RPG platformer game **_The last Ronin_** set in ancient Japan! 
-![demo_layers1](uploads/4a42ace6d53ac63addc8babe42d926bd/demo_layers1.png)
+![image](https://github.com/user-attachments/assets/57ee065b-ca14-4706-a5bb-6d7ab8e7a34a)
 You play as a Ronin warrior on a quest to defeat evil ninjas and samurais and restore peace to the land. There are multiple levels to explore, each with its own unique challenges and enemies. Here are some tips to get you started:
 
 ## Controls
